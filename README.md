@@ -11,9 +11,9 @@
 
 ## About Me
 
-**I’m Ali, a Full-Stack & AI Engineer.** I came to Korea from Uzbekistan as a Global Korea Scholarship (GKS) recipient over five years ago. I have 4+ years of web development experience spanning user interfaces, backend systems and AI features.
+**I’m Ali, a Full-Stack & AI Engineer** with 4+ years of web development experience. I came to Korea from Uzbekistan as a Global Korea Scholarship (GKS) recipient and have lived here for over five years.
 
-My experience as an international student shapes how I build software. For **Golden Ticket**, I built a scholarship search feature and made the platform available in five languages, including Korean. I enjoy working in Korean and English with teammates who bring different perspectives.
+I **take ownership of web applications from design through testing and deployment**. I’ve built applications with Next.js and NestJS and fine-tuned language models in Python for AI features. My strongest skills are designing databases and APIs and tracing complex backend issues to their root causes.
 
 **Languages**　Korean (TOPIK Level 5) · English (TOEFL 107) · Uzbek (native)
 
