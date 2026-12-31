@@ -3,14 +3,10 @@
 <img src="./assets/identity-ko.png" width="100%" alt="무하마드알리 네마토프 · 풀스택 · AI 엔지니어 · 소프트웨어 및 AI 개발 직무 제안을 환영합니다.">
 
 <p align="center">
-  <strong>채용·협업 문의</strong><br>
-  <a href="mailto:nmuhammadali2001@gmail.com">nmuhammadali2001@gmail.com</a> · <a href="https://www.linkedin.com/in/muhammadali-nematov-b14b84341/">LinkedIn ↗</a>
-</p>
-
-<p align="center">
-  <a href="#자기소개"><img src="./assets/about-ko.svg" width="32%" alt="자기소개"></a>
-  <a href="#주요-프로젝트"><img src="./assets/projects-ko.svg" width="32%" alt="주요 프로젝트"></a>
-  <a href="#기술-스택"><img src="./assets/stack-ko.svg" width="32%" alt="기술 스택"></a>
+  <a href="#자기소개"><img src="./assets/about-ko.svg" width="24%" alt="자기소개"></a>
+  <a href="#주요-프로젝트"><img src="./assets/projects-ko.svg" width="24%" alt="프로젝트"></a>
+  <a href="#기술-스택"><img src="./assets/stack-ko.svg" width="24%" alt="기술 스택"></a>
+  <a href="#연락처"><img src="./assets/contact-ko.svg" width="24%" alt="연락처"></a>
 </p>
 
 ## 자기소개
@@ -67,3 +63,23 @@
 <img src="./assets/tools-ko.png" width="100%" alt="TypeScript, JavaScript, Python, HTML5, React, Next.js, Redux, Sass, Node.js, NestJS, Express, FastAPI, PostgreSQL, MongoDB, MySQL, GraphQL, PyTorch, Hugging Face, MediaPipe, Colab, Git, GitHub, Docker, Linux">
 
 <sub>기술 아이콘 제공 <a href="https://simpleicons.org/">Simple Icons</a></sub>
+
+## 연락처
+
+<table>
+<tr>
+<td width="67%" valign="middle">
+
+**채용 및 협업 문의**
+
+풀스택 개발과 AI 관련 제안을 환영합니다. 한국어나 영어로 편하게 연락해 주세요.
+
+<a href="mailto:nmuhammadali2001@gmail.com"><img src="./assets/email-ko.svg" width="45%" alt="이메일 보내기"></a> <a href="https://www.linkedin.com/in/muhammadali-nematov-b14b84341/"><img src="./assets/linkedin.svg" width="45%" alt="LinkedIn"></a>
+
+</td>
+<td width="33%" align="center" valign="middle">
+<img src="./assets/kakao.png" width="156" alt="카카오톡 QR 코드"><br>
+<sub><strong>카카오톡 QR</strong></sub>
+</td>
+</tr>
+</table>
