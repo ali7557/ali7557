@@ -3,6 +3,11 @@
 <img src="./assets/identity-en.png" width="100%" alt="Muhammadali Nematov · Full-Stack & AI Engineer · Open to Software Engineering & AI opportunities">
 
 <p align="center">
+  <strong>Hiring & collaboration</strong><br>
+  <a href="mailto:nmuhammadali2001@gmail.com">nmuhammadali2001@gmail.com</a> · <a href="https://www.linkedin.com/in/muhammadali-nematov-b14b84341/">LinkedIn ↗</a>
+</p>
+
+<p align="center">
   <a href="#about-me"><img src="./assets/about-en.svg" width="32%" alt="About Me"></a>
   <a href="#selected-projects"><img src="./assets/projects-en.svg" width="32%" alt="Selected projects"></a>
   <a href="#tech-stack"><img src="./assets/stack-en.svg" width="32%" alt="Tech stack"></a>
@@ -10,7 +15,9 @@
 
 ## About Me
 
-**Full-Stack & AI Engineer** with 4+ years of development experience. Curious, adaptable, and driven by challenges, I take ownership of my work and enjoy turning ideas into practical solutions.
+**I’m Ali, a Full-Stack & AI Engineer.** I’ve spent 4+ years building web applications, including Golden Ticket, a multilingual scholarship platform, and Aevon AI, a voice assistant.
+
+I’m especially interested in how software recovers when a connection drops. For Aevon, I built and tested a retry system that lets users resume an interrupted chat without duplicating messages.
 
 - 🌍 **Languages:** Uzbek, English (TOEFL 107), Korean (TOPIK 5)
 - 🎓 **Background:** Global Korea Scholarship (GKS) recipient

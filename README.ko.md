@@ -3,6 +3,11 @@
 <img src="./assets/identity-ko.png" width="100%" alt="무하마드알리 네마토프 · 풀스택 · AI 엔지니어 · 소프트웨어 및 AI 개발 직무 제안을 환영합니다.">
 
 <p align="center">
+  <strong>채용·협업 문의</strong><br>
+  <a href="mailto:nmuhammadali2001@gmail.com">nmuhammadali2001@gmail.com</a> · <a href="https://www.linkedin.com/in/muhammadali-nematov-b14b84341/">LinkedIn ↗</a>
+</p>
+
+<p align="center">
   <a href="#자기소개"><img src="./assets/about-ko.svg" width="32%" alt="자기소개"></a>
   <a href="#주요-프로젝트"><img src="./assets/projects-ko.svg" width="32%" alt="주요 프로젝트"></a>
   <a href="#기술-스택"><img src="./assets/stack-ko.svg" width="32%" alt="기술 스택"></a>
@@ -10,7 +15,9 @@
 
 ## 자기소개
 
-4년 넘게 웹 서비스를 개발해 온 **풀스택 개발자**입니다. 낯선 환경에도 빠르게 적응하고, 궁금한 점은 직접 실험하며 답을 찾습니다. 맡은 일은 끝까지 책임지고, 아이디어를 사람들이 실제로 쓸 수 있는 서비스로 만드는 일을 좋아합니다.
+**풀스택 · AI 엔지니어 무하마드알리 네마토프(Ali)입니다.** 4년 넘게 웹 서비스를 개발하며 다국어 장학금 검색 플랫폼 Golden Ticket과 음성 비서 Aevon AI를 만들었습니다.
+
+사용자가 겪는 작은 불편을 끝까지 파고드는 편입니다. Aevon에서는 답변 도중 연결이 끊겨도 다시 시도하면 같은 메시지가 두 번 저장되지 않도록 설계하고 테스트했습니다.
 
 - 🌍 **사용 언어**　우즈베크어(모국어), 영어(TOEFL 107점), 한국어(TOPIK 5급)
 - 🎓 **장학 이력**　대한민국 정부초청 외국인 장학생(GKS) 선정
