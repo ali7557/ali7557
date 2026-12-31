@@ -11,13 +11,11 @@
 
 ## About Me
 
-**I’m Ali, a Full-Stack & AI Engineer.** I’ve spent 4+ years building web applications, including Golden Ticket, a multilingual scholarship platform, and Aevon AI, a voice assistant.
+**I’m Ali, a Full-Stack & AI Engineer.** I came to Korea from Uzbekistan as a Global Korea Scholarship (GKS) recipient over five years ago. I have 4+ years of web development experience spanning user interfaces, backend systems and AI features.
 
-I’m especially interested in how software recovers when a connection drops. For Aevon, I built and tested a retry system that lets users resume an interrupted chat without duplicating messages.
+My experience as an international student shapes how I build software. For **Golden Ticket**, I built a scholarship search feature and made the platform available in five languages, including Korean. I enjoy working in Korean and English with teammates who bring different perspectives.
 
-- 🌍 **Languages:** Uzbek, English (TOEFL 107), Korean (TOPIK 5)
-- 🎓 **Background:** Global Korea Scholarship (GKS) recipient
-- 💡 **Interests:** AI, System Design & Entrepreneurship
+**Languages**　Korean (TOPIK Level 5) · English (TOEFL 107) · Uzbek (native)
 
 ## Selected projects
 
