@@ -11,11 +11,11 @@
 
 ## About Me
 
-**I’m Ali, a Full-Stack & AI Engineer** with 4+ years of web development experience. I came to Korea from Uzbekistan as a Global Korea Scholarship (GKS) recipient and have lived here for over five years.
+**I’m Muhammadali Nematov (Ali), a Full-Stack & AI Engineer with 4+ years of development experience.** I’ve lived in Korea for over five years since arriving as a Global Korea Scholarship (GKS) recipient.
 
-I **take ownership of web applications from design through testing and deployment**. I’ve built applications with Next.js and NestJS and fine-tuned language models in Python for AI features. My strongest skills are designing databases and APIs and tracing complex backend issues to their root causes.
+My work spans frontend and backend development, system design, DevOps and AI engineering. **I can take ownership of a product from planning and development through deployment and operations.** I learn new technologies quickly and see complex problems through to resolution.
 
-**Languages**　Korean (TOPIK Level 5) · English (TOEFL 107) · Uzbek (native)
+**Languages**　Korean (fluent, TOPIK Level 5) · English (fluent, TOEFL 107) · Uzbek (native)
 
 ## Selected projects
 
